@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Salon Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>Glow Salon</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#services">Services</a>
+            <a href="#booking">Book</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Welcome to Glow Salon</h2>
+        <p>Beauty & Care at its Best</p>
+        <button onclick="showAlert()">Book Now</button>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="service-box">
+            <div class="card">Hair Cut</div>
+            <div class="card">Facial</div>
+            <div class="card">Makeup</div>
+        </div>
+    </section>
+
+    <!-- Booking -->
+    <section id="booking">
+        <h2>Book Appointment</h2>
+        <form id="bookingForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="date" required>
+            <button type="submit">Submit</button>
+        </form>
+        <p id="message"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
